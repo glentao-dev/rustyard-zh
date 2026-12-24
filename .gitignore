@@ -1,3 +1,8 @@
 /target
 /dist
 /result
+/build-upstream.log
+/.rustyard-home/
+/zh-cli/backend/
+/zh-cli/.rustyard-home/
+/zh-cli/node_modules/
